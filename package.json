@@ -19,7 +19,7 @@
   "description": "Utility to check the HTTP status of URL endpoints",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@stylistic/eslint-plugin": "5.10.0",
+    "@stylistic/eslint-plugin": "6.0.1",
     "@types/async": "3.2.26",
     "@types/debug": "4.1.13",
     "@types/lodash": "4.17.28",
