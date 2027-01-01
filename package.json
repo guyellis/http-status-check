@@ -33,7 +33,7 @@
     "eslint-plugin-perfectionist": "5.14.0",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.14.0",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.1",
     "prettier": "3.10.1",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
