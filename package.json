@@ -23,7 +23,7 @@
     "@types/async": "3.2.26",
     "@types/debug": "4.1.13",
     "@types/lodash": "4.17.28",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/nodemailer": "8.0.2",
     "@vitest/coverage-v8": "5.1.2",
     "@vitest/eslint-plugin": "1.6.28",
